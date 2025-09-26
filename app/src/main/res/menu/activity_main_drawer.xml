@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_view_dashboard"
+            android:icon="@drawable/ic_dashboard"
+            android:title="@string/menu_dashboard" />
+        <item
+            android:id="@+id/nav_view_expenses"
+            android:icon="@drawable/ic_dashboard"
+            android:title="@string/menu_view_expenses" />
+        <item
+            android:id="@+id/nav_budget_planner"
+            android:icon="@drawable/ic_dashboard"
+            android:title="@string/menu_budget_planner" />
+        <item
+            android:id="@+id/nav_savings_goals"
+            android:icon="@drawable/ic_dashboard"
+            android:title="@string/menu_savings_goals" />
+        <item
+            android:id="@+id/nav_reports"
+            android:icon="@drawable/ic_dashboard"
+            android:title="@string/menu_reports" />
+    </group>
+</menu>

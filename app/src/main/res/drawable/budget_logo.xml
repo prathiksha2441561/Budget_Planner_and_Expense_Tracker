@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M60,60m-50,0a50,50 0,1 1,100 0a50,50 0,1 1,-100 0" />
+    
+    <!-- Dollar Sign -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,25 L60,35 M60,85 L60,95 M50,30 Q50,25 55,25 L65,25 Q70,25 70,30 Q70,35 65,35 L55,35 Q50,35 50,30 M50,70 Q50,65 55,65 L65,65 Q70,65 70,70 Q70,75 65,75 L55,75 Q50,75 50,70" />
+    
+    <!-- Chart Bars -->
+    <rect
+        android:fillColor="#FFFFFF"
+        android:x="35dp"
+        android:y="50dp"
+        android:width="8dp"
+        android:height="20dp" />
+    <rect
+        android:fillColor="#FFFFFF"
+        android:x="45dp"
+        android:y="45dp"
+        android:width="8dp"
+        android:height="25dp" />
+    <rect
+        android:fillColor="#FFFFFF"
+        android:x="55dp"
+        android:y="40dp"
+        android:width="8dp"
+        android:height="30dp" />
+    <rect
+        android:fillColor="#FFFFFF"
+        android:x="65dp"
+        android:y="35dp"
+        android:width="8dp"
+        android:height="35dp" />
+    <rect
+        android:fillColor="#FFFFFF"
+        android:x="75dp"
+        android:y="48dp"
+        android:width="8dp"
+        android:height="22dp" />
+    
+    <!-- Piggy Bank -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M25,75 Q25,70 30,70 L35,70 Q40,70 40,75 L40,85 Q40,90 35,90 L30,90 Q25,90 25,85 Z" />
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M32.5,67.5 A7.5,7.5 0 1,1 32.5,82.5 A7.5,7.5 0 1,1 32.5,67.5 Z" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M30,72 A1,1 0 1,1 30,74 A1,1 0 1,1 30,72 Z" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M35,72 A1,1 0 1,1 35,74 A1,1 0 1,1 35,72 Z" />
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M32.5,78 Q32.5,80 30,80" />
+    
+</vector>

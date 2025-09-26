@@ -1,0 +1,110 @@
+<resources>
+    <string name="app_name">Budget Planner Pro</string>
+    <string name="login_username_hint">Username</string>
+    <string name="login_password_hint">Password</string>
+    <string name="login_button_text">LOGIN</string>
+    <string name="signup_link_text">Don\'t have an account? Sign up</string>
+    
+    <!-- Signup Strings -->
+    <string name="signup_title">Create Account</string>
+    <string name="signup_full_name_hint">Full Name</string>
+    <string name="signup_email_hint">Email</string>
+    <string name="signup_username_hint">Username</string>
+    <string name="signup_password_hint">Password</string>
+    <string name="signup_confirm_password_hint">Confirm Password</string>
+    <string name="signup_button_text">CREATE ACCOUNT</string>
+    <string name="login_link_text">Already have an account? Login</string>
+
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Budget Planner Pro</string>
+    <string name="nav_header_subtitle">Smart Budget Planning &amp; Expense Tracking</string>
+    <string name="nav_header_desc">Navigation header</string>
+
+    <string name="menu_view_expenses">Expenses</string>
+    <string name="menu_dashboard">Budget Overview</string>
+    <string name="menu_budget_planner">Budget Planner</string>
+    <string name="menu_savings_goals">Savings Goals</string>
+    <string name="menu_reports">Reports &amp; Analytics</string>
+
+    <string-array name="category_options">
+        <item>Food &amp; Dining</item>
+        <item>Transportation</item>
+        <item>Shopping &amp; Retail</item>
+        <item>Entertainment</item>
+        <item>Bills &amp; Utilities</item>
+        <item>Healthcare &amp; Medical</item>
+        <item>Education</item>
+        <item>Housing &amp; Rent</item>
+        <item>Insurance</item>
+        <item>Savings &amp; Investments</item>
+        <item>Personal Care</item>
+        <item>Travel &amp; Vacation</item>
+        <item>Gifts &amp; Donations</item>
+        <item>Subscriptions</item>
+        <item>Other</item>
+    </string-array>
+    
+    <string-array name="payment_methods">
+        <item>Cash</item>
+        <item>Credit Card</item>
+        <item>Debit Card</item>
+        <item>Bank Transfer</item>
+        <item>Digital Wallet</item>
+        <item>Check</item>
+    </string-array>
+    
+    <string-array name="recurring_types">
+        <item>One-time</item>
+        <item>Weekly</item>
+        <item>Monthly</item>
+        <item>Yearly</item>
+    </string-array>
+
+    <string name="add_expense_title">EXPENSE TITLE:</string>
+    <string name="add_expense_amount">AMOUNT:</string>
+    <string name="add_expense_date">DATE:</string>
+    <string name="add_expense_category">CATEGORY:</string>
+    <string name="add_expense_description">DESCRIPTION:</string>
+    <string name="add_button">Add</string>
+    <string name="cancel_button">Cancel</string>
+
+    <string name="total_expenses">TOTAL EXPENSES</string>
+    <string name="monthly_budget">MONTHLY BUDGET</string>
+    <string name="remaining_budget">REMAINING BUDGET</string>
+    
+    <!-- Budget Planning Strings -->
+    <string name="budget_planner_title">Budget Planner</string>
+    <string name="set_budget_limit">Set Budget Limit</string>
+    <string name="category_budget">Category Budget</string>
+    <string name="budget_vs_actual">Budget vs Actual</string>
+    <string name="spending_trends">Spending Trends</string>
+    <string name="over_budget_warning">Over Budget!</string>
+    <string name="budget_remaining">Budget Remaining</string>
+    <string name="budget_spent">Amount Spent</string>
+    <string name="budget_percentage">Percentage Used</string>
+    
+    <!-- Savings Goals Strings -->
+    <string name="savings_goals_title">Savings Goals</string>
+    <string name="create_savings_goal">Create Savings Goal</string>
+    <string name="goal_title">Goal Title</string>
+    <string name="target_amount">Target Amount</string>
+    <string name="current_amount">Current Amount</string>
+    <string name="target_date">Target Date</string>
+    <string name="progress">Progress</string>
+    <string name="add_to_goal">Add to Goal</string>
+    
+    <!-- Reports Strings -->
+    <string name="reports_title">Reports &amp; Analytics</string>
+    <string name="monthly_report">Monthly Report</string>
+    <string name="category_breakdown">Category Breakdown</string>
+    <string name="spending_by_month">Spending by Month</string>
+    <string name="top_categories">Top Categories</string>
+    <string name="export_data">Export Data</string>
+    
+    <!-- Enhanced Expense Strings -->
+    <string name="payment_method">Payment Method</string>
+    <string name="recurring_expense">Recurring Expense</string>
+    <string name="recurring_type">Recurring Type</string>
+    <string name="budget_category">Budget Category</string>
+</resources>

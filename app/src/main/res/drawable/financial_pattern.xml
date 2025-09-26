@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200"
+    android:alpha="0.1">
+    
+    <!-- Dollar signs pattern -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,20 L20,30 M20,70 L20,80 M10,25 Q10,20 15,20 L25,20 Q30,20 30,25 Q30,30 25,30 L15,30 Q10,30 10,25 M10,65 Q10,60 15,60 L25,60 Q30,60 30,65 Q30,70 25,70 L15,70 Q10,70 10,65" />
+    
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,20 L60,30 M60,70 L60,80 M50,25 Q50,20 55,20 L65,20 Q70,20 70,25 Q70,30 65,30 L55,30 Q50,30 50,25 M50,65 Q50,60 55,60 L65,60 Q70,60 70,65 Q70,70 65,70 L55,70 Q50,70 50,65" />
+    
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M100,20 L100,30 M100,70 L100,80 M90,25 Q90,20 95,20 L105,20 Q110,20 110,25 Q110,30 105,30 L95,30 Q90,30 90,25 M90,65 Q90,60 95,60 L105,60 Q110,60 110,65 Q110,70 105,70 L95,70 Q90,70 90,65" />
+    
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M140,20 L140,30 M140,70 L140,80 M130,25 Q130,20 135,20 L145,20 Q150,20 150,25 Q150,30 145,30 L135,30 Q130,30 130,25 M130,65 Q130,60 135,60 L145,60 Q150,60 150,65 Q150,70 145,70 L135,70 Q130,70 130,65" />
+    
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M180,20 L180,30 M180,70 L180,80 M170,25 Q170,20 175,20 L185,20 Q190,20 190,25 Q190,30 185,30 L175,30 Q170,30 170,25 M170,65 Q170,60 175,60 L185,60 Q190,60 190,65 Q190,70 185,70 L175,70 Q170,70 170,65" />
+    
+    <!-- Chart bars pattern -->
+    <rect android:fillColor="#FFFFFF" android:x="20dp" android:y="100dp" android:width="8dp" android:height="20dp" />
+    <rect android:fillColor="#FFFFFF" android:x="35dp" android:y="95dp" android:width="8dp" android:height="25dp" />
+    <rect android:fillColor="#FFFFFF" android:x="50dp" android:y="90dp" android:width="8dp" android:height="30dp" />
+    <rect android:fillColor="#FFFFFF" android:x="65dp" android:y="85dp" android:width="8dp" android:height="35dp" />
+    <rect android:fillColor="#FFFFFF" android:x="80dp" android:y="100dp" android:width="8dp" android:height="20dp" />
+    
+    <rect android:fillColor="#FFFFFF" android:x="100dp" android:y="100dp" android:width="8dp" android:height="20dp" />
+    <rect android:fillColor="#FFFFFF" android:x="115dp" android:y="95dp" android:width="8dp" android:height="25dp" />
+    <rect android:fillColor="#FFFFFF" android:x="130dp" android:y="90dp" android:width="8dp" android:height="30dp" />
+    <rect android:fillColor="#FFFFFF" android:x="145dp" android:y="85dp" android:width="8dp" android:height="35dp" />
+    <rect android:fillColor="#FFFFFF" android:x="160dp" android:y="100dp" android:width="8dp" android:height="20dp" />
+    
+    <!-- Coins pattern -->
+    <path android:fillColor="#FFFFFF" android:pathData="M40,142 A8,8 0 1,1 40,158 A8,8 0 1,1 40,142 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M80,142 A8,8 0 1,1 80,158 A8,8 0 1,1 80,142 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M120,142 A8,8 0 1,1 120,158 A8,8 0 1,1 120,142 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M160,142 A8,8 0 1,1 160,158 A8,8 0 1,1 160,142 Z" />
+    
+</vector>
